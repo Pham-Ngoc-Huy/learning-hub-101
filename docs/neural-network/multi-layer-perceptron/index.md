@@ -18,9 +18,9 @@ f(x_{n}, \theta) = \mathbb{I}(w^{T} * x_{n} + b > 0)
 - $x_{n}$: vector đầu vào của `biến` thứ n
 - $w$: vector trọng số (weights) - quyết định độ nghiêng (hướng) của vách ngăn và mức độ quan trọng của từng `biến`
 - $b$: hệ số tự do (bias) - giúp tịnh tiến lại gần hoặc ra xa gốc toạ độ
-- $\theta = (w, b)$: tập hợp toàn bộ tham số mô hình học cần 
-- $w^T x_{n} + b$: 
-    - Phương trình đường thẳng (hoặc siêu phẳng) tuyến tính. 
+- $\theta = (w, b)$: tập hợp toàn bộ tham số mô hình học cần
+- $w^T x_{n} + b$:
+    - Phương trình đường thẳng (hoặc siêu phẳng) tuyến tính.
     - Kết quả phép tính này cho biết điểm $x_n$ nằm về phía nào của vách ngăn (giá trị dương $>0$ ở một bên, giá trị âm $\le 0$ ở bên kia).
 - $\mathbb{I}(\dots)$: Hàm chỉ thị (tương đương hàm bước nhảy Heaviside). Nó kiểm tra điều kiện bên trong ngoặc:
     - Trả về $1$ (thuộc Lớp 1) nếu $w^T x_n + b > 0$ (đúng)
@@ -36,7 +36,7 @@ f(x_{n}, \theta) = \mathbb{I}(w^{T} * x_{n} + b > 0)
 
 ### Vậy thì bài toán ở đây là gì ?
 
-> Cho 2 classes được gán nhãn -> hãy tìm đường thẳng ngăn cách 2 classes đó ? 
+> Cho 2 classes được gán nhãn -> hãy tìm đường thẳng ngăn cách 2 classes đó ?
 
 **Note**: đây là room cho các thuật toán đoán nghiệm - đa nghiệm (Eg: `Gradient Descent`, etc.)
 
@@ -44,9 +44,9 @@ f(x_{n}, \theta) = \mathbb{I}(w^{T} * x_{n} + b > 0)
 
 > **Idea:** ý tưởng là dự đoán nghiệm (tìm mò) - nhưng mà thay vì tìm tất cả nghiệm có thể tìm -> thì mình tìm có phương pháp :D (`Numerical Method`)
 >
-> **Merchanism:** 
+> **Merchanism:**
 > 1. Qua mỗi vòng lặp (`iteration`)
 > 2. Dựa trên việc giảm giá trị của một hàm mất mát nào đó.
 > 3. Nghiệm sẽ được cập nhật tới một ví trí tốt hơn
 
-- 
+-
