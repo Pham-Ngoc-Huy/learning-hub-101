@@ -38,6 +38,7 @@ theme:
 nav:
   - Home: index.md
   - Guidelines: guidelines.md
+  - Contributing: contributing.md
   - Neural Network:
       - Overview: neural-network/index.md
       - Auto-Encoder:

@@ -13,6 +13,10 @@
 - [Auto-Encoder](neural-network/auto-encoder/index.md)
 - [Multi Layer Perceptron](neural-network/multi-layer-perceptron/index.md)
 
+## Đóng góp
+
+- [Hướng dẫn đóng góp nội dung](contributing.md)
+
 # Reference:
 
 [1] https://apxml.com/courses/autoencoders-representation-learning/chapter-2-classic-autoencoder-architecture/basic-autoencoder-math-formulation
