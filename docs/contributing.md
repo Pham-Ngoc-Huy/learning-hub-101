@@ -2,6 +2,10 @@
 
 Trang này hướng dẫn từng bước để một người mới clone repo, thêm/sửa nội dung và gửi thay đổi lên GitHub.
 
+![Quy trình đóng góp nội dung](img/contributing-flow.excalidraw.png)
+
+*Hình: Sáu bước từ clone repo đến Pull Request.*
+
 ## 1. Yêu cầu trước khi bắt đầu
 
 Cài đặt các công cụ sau:
