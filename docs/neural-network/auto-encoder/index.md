@@ -4,14 +4,14 @@
 ![autoencoder-flow](../../img/autoencoder_concept.excalidraw.png)
 
 > 1. Slide này tập trung vào việc giải thích `Auto-Encoder` là gì ?
-> 
-> 2. `Auto-Encoder` được dùng để làm gì ? 
+>
+> 2. `Auto-Encoder` được dùng để làm gì ?
 >
 > 3. `Auto-Encoder` khác biệt gì so với các linear-approach (Eg: `PCA`, `Factor Analysis`) thông thường ?
 
 ## 1. `Auto-Encoder` là gì ?
 
-`Auto-Encoder` là một mô hình học hai phép biến đổi toán học (toán tử) nối tiếp nhau để nén và khôi phục dữ liệu 
+`Auto-Encoder` là một mô hình học hai phép biến đổi toán học (toán tử) nối tiếp nhau để nén và khôi phục dữ liệu
 
 -  Toán tử mã hoá (`Encoder` - **$f$**): Ánh xạ vector dữ liệu đầu vào $x$ (số chiều lớn) sang một vector biểu diễn ẩn $z$ (số chiều nhỏ hơn)
 
@@ -64,19 +64,16 @@ Dễ dàng bổ sung các số hạng vào `Loss-Function` để ép vector $z$ 
 
 So với các phương pháp `Clustering` (như `K-Means`) hoặc chiều một chiều không có toán tử giải mã $g$.
 
-Nhờ có $g(z)$, `Auto-Encoder` có thể đo lường sai số tái tạo 
+Nhờ có $g(z)$, `Auto-Encoder` có thể đo lường sai số tái tạo
 
 ```math
-|| x - g(f(x)) || 
+|| x - g(f(x)) ||
 ```
 
 - Nếu dữ liệu tuân theo quy luật đã học, sai số tái tạo rất nhỏ
 
 - Nếu xuất hiện diểm dữ liệu dị (`outliers`) mô hình sẽ tái tạo sai lệch lớn.
 
-## 3. Chi-tiết 
+## 3. Chi-tiết
 
 - [1. Encoder Network Design](encoder-network-design.md)
-
-
-

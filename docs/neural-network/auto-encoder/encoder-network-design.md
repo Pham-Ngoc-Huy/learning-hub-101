@@ -1,6 +1,6 @@
 # Encoder:
 
-## Encoder là gì 
+## Encoder là gì
 
 Encoder đóng vai trò là `layer` bắt đầu sau `input-layer`
 

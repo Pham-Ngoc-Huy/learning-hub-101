@@ -1,5 +1,6 @@
 site_name: Learning-Hub-101
 site_description: 'Where knowledge meets innovation: A comprehensive learning hub for cutting-edge technologies and concepts.'
+site_url: https://pham-ngoc-huy.github.io/learning-hub-101/
 
 docs_dir: docs
 site_dir: site

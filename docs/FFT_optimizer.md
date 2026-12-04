@@ -44,4 +44,3 @@ Why It Looks Less Like a "Simple Formula"
 In short: Cooley–Tukey is a simple recursive formula designed for human readability and hardware caches; OpenAI’s result is a mathematically explicit, non-uniform circuit construction designed to hit the absolute theoretical minimum number of linear gates.
 Would you like to see:
 How the block-size trick (\(2^{\sqrt{\log N}}\)) mathematically compresses \(\log N\) down to \(\sqrt{\log N}\)Why precomputed scalar weights (\(\alpha, \beta\)) make the math valid in theory but impractical on real CPUs
-
