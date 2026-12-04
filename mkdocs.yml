@@ -38,11 +38,11 @@ theme:
 
 nav:
   - Home: index.md
-  - Guidelines: guidelines.md
-  - Contributing: contributing.md
+  - "How-To-Contribute": contributing.md
   - Neural Network:
       - Overview: neural-network/index.md
       - Auto-Encoder:
+          - Table of Contents: neural-network/auto-encoder/table-of-content.md
           - Overview: neural-network/auto-encoder/index.md
           - Architecture: neural-network/auto-encoder/architecture.md
           - Encoder Network: neural-network/auto-encoder/encoder-network-design.md
@@ -71,6 +71,9 @@ markdown_extensions:
 
 plugins:
   - search
+
+extra_css:
+  - stylesheets/extra.css
 
 extra_javascript:
   - javascripts/mathjax.js
