@@ -1,26 +1,64 @@
-# Auto-Encoder understanding
+# Learning Hub 101
 
-[I. Overview](neural-network/auto-encoder/index.md)
+Where knowledge meets innovation. This hub collects notes on neural networks, autoencoders, and the math behind modern AI.
 
-[II. Guidelines](guidelines.md)
+## Explore the hub
 
-[III. Architecture](neural-network/auto-encoder/architecture.md)
+<div class="grid cards" markdown>
 
-[IV. Understanding-mathematics](understanding-mathematics.md)
+-   __Neural Network__
 
-## Neural Network
+    ---
 
-- [Auto-Encoder](neural-network/auto-encoder/index.md)
-- [Multi Layer Perceptron](neural-network/multi-layer-perceptron/index.md)
+    Start with the big picture and the main building blocks.
 
-## Đóng góp
+    [Open section →](neural-network/index.md)
 
-- [Hướng dẫn đóng góp nội dung](contributing.md)
+-   __Auto-Encoder__
 
-# Reference:
+    ---
 
-[1] https://apxml.com/courses/autoencoders-representation-learning/chapter-2-classic-autoencoder-architecture/basic-autoencoder-math-formulation
+    Encoder, decoder, latent space, and architecture notes.
 
-[2] Adaptive Computation and Machine Learning
-Thomas Dietterich, Editor
-Christopher Bishop, David Heckerman, Michael Jordan, and Michael Kearns, Associate Editors
+    [Open section →](neural-network/auto-encoder/table-of-content.md)
+
+-   __Multi Layer Perceptron__
+
+    ---
+
+    From the perceptron to the perceptron learning algorithm.
+
+    [Open notes →](neural-network/multi-layer-perceptron/index.md)
+
+-   __Understanding Mathematics__
+
+    ---
+
+    The math foundation behind the models.
+
+    [Open notes →](understanding-mathematics.md)
+
+-   __FFT Optimizer__
+
+    ---
+
+    A practical look at the new FFT complexity result.
+
+    [Open notes →](FFT_optimizer.md)
+
+-   __How to Contribute__
+
+    ---
+
+    Clone the repo, create a branch, and ship your first Pull Request.
+
+    [Read the guide →](contributing.md)
+
+</div>
+
+## Start here
+
+!!! tip "New to the hub?"
+
+    Begin with the [Neural Network overview](neural-network/index.md), then read the
+    [contribution guide](contributing.md) when you are ready to add your own notes.
